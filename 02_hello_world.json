@@ -1,0 +1,15 @@
+[
+    {
+        "id": "cd33f52f7252c31d",
+        "type": "http response",
+        "z": "b93554b0df0d2589",
+        "name": "",
+        "statusCode": "",
+        "headers": {
+            "content-type": "text/html"
+        },
+        "x": 310,
+        "y": 140,
+        "wires": []
+    }
+]
